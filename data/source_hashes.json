@@ -1,23 +1,23 @@
 {
   "pib_pmmy_2024": {
     "sha256": "c6b69f099b0ede596df875721fdbb5540bd449cf6344fcd751ff981f66ad0b7d",
-    "checked": "2026-12-27"
+    "checked": "2026-12-28"
   },
   "bs_mudra_2024": {
-    "sha256": "6be11a1c51725cca5efa36467c4b10acb5a9822e34e9ec219468abe1ed68b9e3",
-    "checked": "2026-12-27"
+    "sha256": "183283ef41099b7847164d9792cabfcf8e71be4311f9ff2bc4c89ecb59a81743",
+    "checked": "2026-12-28"
   },
   "paisabazaar_cgtmse": {
     "sha256": "0f706778605b0b63f180ac22dd1e3d954164ec139f8ed64e236d2c4037945ffd",
-    "checked": "2026-12-27"
+    "checked": "2026-12-28"
   },
   "msme_class_notification": {
-    "sha256": "b1740701a022d0a6b4709d8298dd5bbdc37f45e96f7a826a75005e8557513d88",
-    "checked": "2026-12-27"
+    "sha256": "436fccffd271e92d704e63532ce719624a738899b03890220907e4fd1353e02f",
+    "checked": "2026-12-28"
   },
   "msme_pmegp_portal": {
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked": "2026-12-27"
+    "checked": "2026-12-28"
   },
   "dcmsme_cgs": {
     "sha256": "45ef82cf34534b4ca7c48cfb0cbe7972a2808a8f3af15db6787a510aa236eaa8",
